@@ -1,3 +1,5 @@
+# STATUS: HISTORIC
+
 # Triskelion (a triple spiral): AI Model Comparator   
 
 ![triple spiral](static/Triple-Spiral-Symbol.svg.png)  
